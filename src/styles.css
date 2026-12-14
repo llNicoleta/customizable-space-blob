@@ -1,3 +1,13 @@
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-image: url("https://wallpaperaccess.com/full/17509.jpg");
+  background-size: cover;
+  backdrop-filter: brightness(20%);
+  cursor: default;
+}
+
 canvas {
   outline: none;
   cursor: default !important;
@@ -11,10 +21,10 @@ canvas {
   color: white;
   cursor: default;
   font-family: ".SF NS Mono", sans-serif;
+}
 
-  & > p {
-    margin: 0.3rem 0;
-  }
+.instructions > p {
+  margin: 0.3rem 0;
 }
 
 .instructions-list {
