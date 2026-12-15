@@ -1,0 +1,44 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-image: url("https://wallpaperaccess.com/full/17509.jpg");
+  background-size: cover;
+  backdrop-filter: brightness(20%);
+  cursor: default;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  outline: none;
+  cursor: default !important;
+}
+
+.instructions {
+  user-select: none;
+  position: absolute;
+  bottom: 20px;
+  left: 25px;
+  right: 25px;
+  color: white;
+  cursor: default;
+  font-family: ".SF NS Mono", monospace, sans-serif;
+}
+
+.instructions-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 1.25rem;
+}
+
+.instructions-list > p {
+  margin: 0;
+}

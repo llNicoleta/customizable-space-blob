@@ -1,5 +1,9 @@
-import { bootstrapApplication } from '@angular/platform-browser';
-import { AppComponent } from './app/app.component';
+import './styles.css';
+import { SpaceBlobApp } from './space-blob';
 
-bootstrapApplication(AppComponent)
-  .catch(err => console.error(err));
+const canvas = document.getElementById('canvas');
+if (!(canvas instanceof HTMLCanvasElement)) {
+  throw new Error('Canvas element #canvas not found');
+}
+
+new SpaceBlobApp(canvas);
